@@ -334,7 +334,7 @@
 			this.addEventListener("tick", checkEndOfAnimation);
 			function checkEndOfAnimation() {
 				if (this.currentFrame == this.totalFrames) {
-					window.location.href = "./pages/home.html";
+					window.location.href = "./player.html#pages/home.html";
 				}
 			}
 		}

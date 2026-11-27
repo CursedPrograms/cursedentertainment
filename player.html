@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursed Entertainment</title>
+  <meta name="description" content="Cursed Entertainment: games, music, stories, films and tools. It's Damn Fun.">
+  <link rel="icon" type="image/png" href="cursedFavicon.png">
+  <link rel="stylesheet" href="site/player.css">
+</head>
+<body>
+  <!-- The site lives in this frame; the player bar below stays put while pages change, so music keeps playing. -->
+  <iframe id="page" name="page" title="Cursed Entertainment" allow="autoplay; fullscreen"></iframe>
+
+  <div id="bar" hidden>
+    <span class="bar-label">NOW PLAYING</span>
+    <iframe id="sc" title="SoundCloud player" allow="autoplay"></iframe>
+    <button type="button" id="bar-close" title="Stop and close the player" aria-label="Stop and close the player">&times;</button>
+  </div>
+
+  <script src="https://w.soundcloud.com/player/api.js"></script>
+  <script src="site/player.js"></script>
+</body>
+</html>
