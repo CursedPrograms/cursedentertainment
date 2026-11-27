@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const games = [
     { value: 'https://cursed-entertainment.itch.io/araknia', label: 'Araknia' },
     { value: 'https://cursed-entertainment.itch.io/nystylla', label: 'Nystylla: Girls of Maluxzka' },
-    { value: 'https://cursed-entertainment.itch.io/arise-mexzmiriah', label: 'Arise Mexziriah' },
+    { value: 'https://cursed-entertainment.itch.io/arise-mexzmiriah', label: 'Arise Mexzmiriah' },
     { value: 'https://cursed-entertainment.itch.io/mirror-macabre', label: 'Mirror Macabre' },
     { value: 'https://cursed-entertainment.itch.io/retrofizia-beginning', label: 'Retrofizia - Beginning' }
   ];
