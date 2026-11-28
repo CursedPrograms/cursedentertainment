@@ -12,10 +12,13 @@
 @import url('mobile-style.css');
 @import url('form-style.css');
 
-@font-face {
-  font-family: 'Futura';
-  src: url('https://fonts.googleapis.com/css?family=Futura');
-}
+/* Futura from the PC it's installed on (Google Fonts has no Futura; asking it only raised an error) */
+@font-face { font-family: 'Futura'; font-weight: 300; src: local('FuturaBT-Light'), local('Futura Lt BT'); }
+@font-face { font-family: 'Futura'; font-weight: 400; src: local('FuturaBT-Book'), local('Futura Bk BT'); }
+@font-face { font-family: 'Futura'; font-weight: 400; font-style: italic; src: local('FuturaBT-BookItalic'); }
+@font-face { font-family: 'Futura'; font-weight: 500 800; src: local('FuturaBT-Heavy'), local('Futura Hv BT'); }
+@font-face { font-family: 'Futura'; font-weight: 500 800; font-style: italic; src: local('FuturaBT-HeavyItalic'); }
+@font-face { font-family: 'Futura'; font-weight: 900; src: local('FuturaBT-ExtraBlack'), local('Futura XBlk BT'); }
 
 html,
 body {
