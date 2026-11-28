@@ -34,7 +34,6 @@
     ["stories", "Stories", "pages/stories/stories.html"],
     ["", "Arcade Phantasm", "https://arcade-phantasm.netlify.app/"],
     ["", "itch.io", "https://cursed-entertainment.itch.io/"],
-    ["", "GJ Portfolio", "https://cursedentertainment.indie.af/"],
     ["", "CEChat", "https://ce-chat.netlify.app/"],
     ["", "Directory", "https://cursed-entertainment.github.io/cursed-directory/"]
   ];
